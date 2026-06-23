@@ -1,0 +1,41 @@
+# === Core Maven Outputs ===
+target/
+*.jar
+*.war
+*.ear
+
+# === Eclipse Specific Files ===
+.metadata/
+.classpath
+.project
+.settings/
+*.launch
+*.beaninfo
+bin/
+
+# === Playwright Specific Outputs ===
+# Ignore downloaded browser binaries if they land inside the project directory
+.local-browsers/
+# Ignore default playwright trace and video artifacts if captured locally
+test-results/
+playwright-report/
+blob-report/
+
+# === TestNG & Report Files ===
+test-output/
+surefire-reports/
+*.dump
+*.dumpstream
+*.log
+
+# === ExtentReports / Custom HTML Reports ===
+# Uncomment the line below if you don't want to push test execution reports to Git
+# html-report/
+# *.html
+
+# === OS & IDE Backups ===
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
+.vscode/
